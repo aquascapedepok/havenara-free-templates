@@ -1,2 +1,22 @@
-# havenara-free-templates
-Free Havenara templates (Rp0) under the Havenara Regular license — credit and backlink required. https://havenarastudio.com
+# Havenara Free Templates
+
+Free templates from [Havenara](https://havenarastudio.com).
+
+## Templates
+
+| Template | Download | Price |
+| --- | --- | --- |
+| Aurelia Barista | [havenara-aurelia-barista-gratis.zip](havenara-aurelia-barista-gratis.zip) | Rp0 |
+| Chika Admin | [havenara-chika-admin-gratis.zip](havenara-chika-admin-gratis.zip) | Rp0 |
+| Admin Dashboard | [havenara-admin-dashboard-gratis.zip](havenara-admin-dashboard-gratis.zip) | Rp0 |
+| Dual Template | [havenara-dual-template-gratis.zip](havenara-dual-template-gratis.zip) | Rp0 |
+
+## License
+
+These templates are provided under the **Havenara Regular** license at **Rp0**.
+
+Credit and a backlink to Havenara are **required**. When you use a template from this repository, you must keep the Havenara credit and include a backlink to [havenarastudio.com](https://havenarastudio.com).
+
+## Havenara
+
+Visit the Havenara landing page: [https://havenarastudio.com](https://havenarastudio.com)
