@@ -14,6 +14,11 @@ Free templates from [Havenara](https://havenarastudio.com).
 | Blog Pribadi | [havenara-blog-pribadi-gratis.zip](havenara-blog-pribadi-gratis.zip) | Rp0 |
 | Company Profile | [havenara-company-profile-gratis.zip](havenara-company-profile-gratis.zip) | Rp0 |
 | Koperasi | [havenara-koperasi-gratis.zip](havenara-koperasi-gratis.zip) | Rp0 |
+| Fine Dining | [havenara-fine-dining-gratis.zip](havenara-fine-dining-gratis.zip) | Rp0 |
+| Boutique Spa | [havenara-boutique-spa-gratis.zip](havenara-boutique-spa-gratis.zip) | Rp0 |
+| Luxury Rental | [havenara-luxury-rental-gratis.zip](havenara-luxury-rental-gratis.zip) | Rp0 |
+| Haute Horology | [havenara-haute-horology-gratis.zip](havenara-haute-horology-gratis.zip) | Rp0 |
+| Interior Studio | [havenara-interior-studio-gratis.zip](havenara-interior-studio-gratis.zip) | Rp0 |
 
 ## License
 
