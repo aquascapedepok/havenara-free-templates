@@ -11,6 +11,9 @@ Free templates from [Havenara](https://havenarastudio.com).
 | Admin Dashboard | [havenara-admin-dashboard-gratis.zip](havenara-admin-dashboard-gratis.zip) | Rp0 |
 | Dual Template | [havenara-dual-template-gratis.zip](havenara-dual-template-gratis.zip) | Rp0 |
 | Aurelia Estates | [havenara-aurelia-estates-gratis.zip](havenara-aurelia-estates-gratis.zip) | Rp0 |
+| Blog Pribadi | [havenara-blog-pribadi-gratis.zip](havenara-blog-pribadi-gratis.zip) | Rp0 |
+| Company Profile | [havenara-company-profile-gratis.zip](havenara-company-profile-gratis.zip) | Rp0 |
+| Koperasi | [havenara-koperasi-gratis.zip](havenara-koperasi-gratis.zip) | Rp0 |
 
 ## License
 
