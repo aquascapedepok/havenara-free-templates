@@ -10,6 +10,7 @@ Free templates from [Havenara](https://havenarastudio.com).
 | Chika Admin | [havenara-chika-admin-gratis.zip](havenara-chika-admin-gratis.zip) | Rp0 |
 | Admin Dashboard | [havenara-admin-dashboard-gratis.zip](havenara-admin-dashboard-gratis.zip) | Rp0 |
 | Dual Template | [havenara-dual-template-gratis.zip](havenara-dual-template-gratis.zip) | Rp0 |
+| Aurelia Estates | [havenara-aurelia-estates-gratis.zip](havenara-aurelia-estates-gratis.zip) | Rp0 |
 
 ## License
 
